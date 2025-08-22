@@ -6,7 +6,7 @@ Ce projet, développé dans le cadre d'un stage de fin d'études, est une applic
 
 Elle a été développée avec **Python** en utilisant les bibliothèques **Streamlit** pour l'interface web, **Pandas** pour la manipulation des données et **Plotly** pour les visualisations interactives.
 
-![Aperçu de l'application en thème clair](https://imgur.com/a/MLrwRE7 )
+![Aperçu de l'application en thème clair](https://imgur.com/a/MLrwRE7.png )
 *(Vous pouvez ajouter une capture d'écran de votre application ici pour un rendu plus visuel)*
 
 ## ✨ Fonctionnalités principales
