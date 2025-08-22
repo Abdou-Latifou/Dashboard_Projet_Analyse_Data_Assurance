@@ -1,0 +1,16 @@
+# Dossiers d'environnement virtuel
+venv/
+*.venv/
+env/
+.env
+
+# Dossiers de cache Python
+__pycache__/
+*.pyc
+
+# Dossiers de données générées (on ne veut pas stocker les données sur GitHub)
+donnees_brutes_agences/
+temp_charts/
+
+# Fichiers système
+.DS_Store
